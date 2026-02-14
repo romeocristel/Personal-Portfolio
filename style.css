@@ -1,0 +1,71 @@
+body {
+    background-color: #c9af8e;
+    text-align: center;
+    
+}
+
+h2 {
+    width: 40%;
+    height: 45px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: brown;
+    border-radius: 20rem;
+    font-size: 30px;
+    text-align:inherit;
+    font-family:cursive;
+}
+
+h1 {
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color:brown;
+    border-radius: 10px;
+}
+
+#me {
+    font-size: 50px;
+    font-style: italic;
+}
+
+p {
+    font-size: 30px;
+}
+
+ol, ul {
+    display: inline-block;
+    font-size: 30px;
+    text-align:left;
+}
+
+section{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+header {
+    padding: 16rem;
+}
+
+
+.age, .hobbies, .interest {
+    display: flex; flex-direction:column;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.age2, .hobbies2, .interest2 {
+    width: 32%;
+    padding: 20px;
+    background-color: bisque;
+    border: 1px solid #1d1b1b;
+    text-align: center;
+
+}
+
+
